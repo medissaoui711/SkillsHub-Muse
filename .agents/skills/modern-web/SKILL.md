@@ -34,7 +34,7 @@ description: >-
    - انتقالات حالة وتغيير مشاهد: `View Transitions API`.
    - تأثيرات مرتبطة بالتمرير: `Scroll-driven Animations` (`animation-timeline`) للحفاظ على سلاسة الخيط الرئيسي.
    - تخطيط متجاوب ومرن: `Flexbox` لأحادي البعد، `CSS Grid` لثنائي البعد، `Container Queries` (`@container`) للمكونات المستقلة، وحدات العرض الحديثة (`dvh`/`svh`)، صور مرنة (`max-inline-size: 100%`، `block-size: auto`، `aspect-ratio`)، ومراعاة قدرات الجهاز (`pointer: coarse`/`fine`، `orientation`).
-3. **قاعدة العربية وRTL:** استخدم دائمًا الخصائص المنطقية (`inline-size`، `block-size`، `margin-inline`، `padding-inline`، `inset-inline-start`) بدل الخصائص الفيزيائية لتعمل التخطيطات والتموضعات تلقائيًا في `RTL` و`LTR`.
+3. **قاعدة العربية وRTL:** استخدم دائمًا الخصائص المنطقية (`inline-size`، `block-size`، `margin-inline`، `padding-inline`، `inset-inline-start`) بدل الخصائص الفيزيائية لتعمل التخطيطات والتموضعات تلقائيًا في `RTL` و`LTR`. استثناء وحيد: `transform-origin` لا تقبل قيمًا منطقية، فاضبطها فيزيائيًا صراحة بحسب `dir` (مثل `left` افتراضيًا و`right` في `RTL` لشريط تقدم يبدأ من جهة البداية).
 4. تحقّق من حالة الدعم (`Baseline`) وأضف بديلًا تدريجيًا (`@supports` أو سلوكًا وظيفيًا آمنًا) عند استخدام ميزة حديثة قد تغيب في متصفحات أقدم.
 5. **مراعاة الحركة:** احترم `prefers-reduced-motion` وحرّك الخصائص الصديقة للمركّب (`transform` و`opacity`) لتجنب إعادة التخطيط المكلفة.
 
@@ -61,4 +61,4 @@ description: >-
 ## مثال استعمال واحد
 
 - **الطلب:** «استبدل شريط التقدم المعتمد على مستمع `scroll` في JavaScript بحل CSS حديث متوافق مع `RTL`.»
-- **المخرج المتوقع:** تنفيذ شريط تقدم يعتمد على `animation-timeline: scroll()` مع `transform: scaleX()` ومرتكز `transform-origin: inline-end` (أو منطق `RTL` مناسب)، مع التفاف `@supports not` للبديل الآمن وتعطيل الحركة عند تفعيل `prefers-reduced-motion`.
+- **المخرج المتوقع:** تنفيذ شريط تقدم يعتمد على `animation-timeline: scroll()` مع `transform: scaleX()` ومرتكز تحويل فيزيائي بحسب الاتجاه (`transform-origin: left` افتراضيًا و`right` عند `[dir="rtl"]`، لأن `transform-origin` لا تقبل قيمًا منطقية مثل `inline-end`)، مع التفاف `@supports not` للبديل الآمن وتعطيل الحركة عند تفعيل `prefers-reduced-motion`.
