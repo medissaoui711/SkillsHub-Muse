@@ -11,7 +11,7 @@ description: >-
   ولا عند بناء واجهة أو صفحة (استخدم frontend-design).
 ---
 
-# image-prompting — صياغة برومبتات الصور الثابتة وتحريرها (Muse)
+# image-prompting — صياغة برومبتات الصور الثابتة وتحريرها (Muse Code)
 
 ## الهدف
 

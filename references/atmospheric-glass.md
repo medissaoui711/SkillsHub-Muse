@@ -1,6 +1,6 @@
 # الأسطح الزجاجية المتدرجة (Atmospheric Glass)
 
-ملخص عملي من صياغة **SkillsHub** مستلهم من مثال `atmospheric-glass/DESIGN.md` ضمن مستودع `google-labs-code/design.md` (رخصة **Apache License 2.0**). لا يتضمن هذا الملف نسخًا حرفيًا للنص أو القيم الأصلية.
+ملخص عملي من صياغة **SkillsHub-Muse** مستلهم من مثال `atmospheric-glass/DESIGN.md` ضمن مستودع `google-labs-code/design.md` (رخصة **Apache License 2.0**). لا يتضمن هذا الملف نسخًا حرفيًا للنص أو القيم الأصلية.
 
 ## الفكرة
 

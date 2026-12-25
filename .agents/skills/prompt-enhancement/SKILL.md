@@ -11,7 +11,7 @@ description: >-
   ولا لكتابة برومبت فيديو (استخدم video-prompting).
 ---
 
-# prompt-enhancement — تحسين أفكار التصميم إلى برومبتات منظمة (Muse)
+# prompt-enhancement — تحسين أفكار التصميم إلى برومبتات منظمة (Muse Code)
 
 ## الهدف
 

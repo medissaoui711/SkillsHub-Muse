@@ -11,7 +11,7 @@ description: >-
   ولا عند تحسين برومبت تصميم واجهة (استخدم prompt-enhancement).
 ---
 
-# video-prompting — صياغة برومبتات الفيديو والمشاهد المتحركة (Muse)
+# video-prompting — صياغة برومبتات الفيديو والمشاهد المتحركة (Muse Code)
 
 ## الهدف
 

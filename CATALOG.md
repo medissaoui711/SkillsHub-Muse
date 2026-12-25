@@ -1,4 +1,4 @@
-# CATALOG — فهرس SkillsHub وتراخيص المصادر وحالات الاعتماد
+# CATALOG — فهرس SkillsHub-Muse وتراخيص المصادر وحالات الاعتماد
 
 يوثّق هذا الفهرس جميع المهارات الثماني والمراجع الثلاثة والقالبين والمثال التطبيقي والاختبارات داخل **SkillsHub-Muse**، مع سجل كامل لفحص كل مصدر من المصادر الأحد عشر وتراخيصها.
 
@@ -8,7 +8,7 @@
 
 > **اكتمال فحص المصادر (2026-12-25):** بعد استلام أجزاء الروابط الستة (`#1، #4، #5، #7، #8، #9`) وتركيبها كاملةً، اكتمل فحص جميع المصادر الأحد عشر وتراخيصها وإعادة صياغة مبادئها دون نسخ حرفي.
 
-| رقم | الرابط الكامل بعد التركيب | المهارة المقابلة | تاريخ الفحص | حالة الوصول | الترخيص الفعلي | كيف عولج في SkillsHub |
+| رقم | الرابط الكامل بعد التركيب | المهارة المقابلة | تاريخ الفحص | حالة الوصول | الترخيص الفعلي | كيف عولج في SkillsHub-Muse |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design` | `frontend-design` | 2026-12-25 | متاح ومفحوص | Apache License 2.0 | أُعيدت صياغة دورة العمل الرباعية، تجنب الافتتاحيات المكررة، حد عائلتي الخطوط، `tabular-nums`، التباين `≥ 4.5:1`، ودعم `prefers-reduced-motion` |
 | 2 | `https://github.com/google-labs-code/design.md` | `design-system` | 2026-12-25 | متاح ومفحوص | Apache License 2.0 | أُعيدت صياغة مبادئ تنسيق `DESIGN.md` (ترويسة YAML للرموز + شرح Markdown) في `design-system` و`design-md-spec.md` و`DESIGN.template.md` دون نسخ حرفي |
@@ -22,39 +22,39 @@
 | 10 | `https://design.google/library/google-ai-era-visual-identity` | مرجع عام | 2026-12-25 | متاح ومفحوص | حقوق نشر وشروط Google العامة (لم يظهر تصريح إعادة نشر نصي/شعارات مفتوح) | استُخلصت الأفكار المفاهيمية فقط في `references/google-ai-visual-identity.md` دون نسخ نصي أو استخدام شعارات/علامات تجارية |
 | 11 | `https://web.dev/learn/design` | مرجع عام / `modern-web` | 2026-12-25 | متاح ومفحوص | CC BY 4.0 للنصوص / Apache 2.0 لنماذج الكود | أُعيدت صياغة مبادئ التصميم المتجاوب في `references/responsive-design.md` ودُمجت قواعده مع الإسناد الكامل |
 
-## 2. فهرس المهارات الثماني (لـ Muse فقط)
+## 2. فهرس المهارات الثماني (لـ Muse Code فقط)
 
 **الحالات المسموح بها فقط:** `مرشحة`، `قيد الدراسة`، `قيد الاختبار`، `معتمدة`.
-لا تُمنح حالة `معتمدة` لأي مهارة قبل اجتياز اختبار التشغيل الحي داخل **Muse**، ولذلك فأقصى حالة حالية لجميع المهارات الثماني بعد اكتمال فحص مصادرها هي `قيد الاختبار`.
+لا تُمنح حالة `معتمدة` لأي مهارة قبل اجتياز اختبار التشغيل الحي داخل **Muse Code** (`muse skills list`، `muse skills validate`، والجولات الثلاث في `tests/INVOCATION-TESTS.md`)، ولذلك فأقصى حالة حالية لجميع المهارات الثماني بعد اكتمال فحص مصادرها هي `قيد الاختبار`.
 
 | المهارة | المسار | الأمر اليدوي | المصادر المرتبطة | الفحص الهيكلي | فحص المصدر الأساسي | الحالة |
 | --- | --- | --- | --- | --- | --- | --- |
-| `design-system` | `.claude/skills/design-system/SKILL.md` | `/design-system` | #2 (Apache 2.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `frontend-design` | `.claude/skills/frontend-design/SKILL.md` | `/frontend-design` | #1 (Apache 2.0) + #2 و#11 | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `modern-web` | `.claude/skills/modern-web/SKILL.md` | `/modern-web` | #6 (Apache 2.0) + #11 (CC BY 4.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `design-extraction` | `.claude/skills/design-extraction/SKILL.md` | `/design-extraction` | #4 (Apache 2.0) + #2 | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `accessibility-audit` | `.claude/skills/accessibility-audit/SKILL.md` | `/accessibility-audit` | #7 (Apache 2.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `prompt-enhancement` | `.claude/skills/prompt-enhancement/SKILL.md` | `/prompt-enhancement` | #5 (Apache 2.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `image-prompting` | `.claude/skills/image-prompting/SKILL.md` | `/image-prompting` | #8 (شروط Google العامة — مفاهيمي) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
-| `video-prompting` | `.claude/skills/video-prompting/SKILL.md` | `/video-prompting` | #9 (شروط Google العامة — مفاهيمي) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `design-system` | `.agents/skills/design-system/SKILL.md` | `/design-system` | #2 (Apache 2.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `frontend-design` | `.agents/skills/frontend-design/SKILL.md` | `/frontend-design` | #1 (Apache 2.0) + #2 و#11 | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `modern-web` | `.agents/skills/modern-web/SKILL.md` | `/modern-web` | #6 (Apache 2.0) + #11 (CC BY 4.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `design-extraction` | `.agents/skills/design-extraction/SKILL.md` | `/design-extraction` | #4 (Apache 2.0) + #2 | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `accessibility-audit` | `.agents/skills/accessibility-audit/SKILL.md` | `/accessibility-audit` | #7 (Apache 2.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `prompt-enhancement` | `.agents/skills/prompt-enhancement/SKILL.md` | `/prompt-enhancement` | #5 (Apache 2.0) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `image-prompting` | `.agents/skills/image-prompting/SKILL.md` | `/image-prompting` | #8 (شروط Google العامة — مفاهيمي) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
+| `video-prompting` | `.agents/skills/video-prompting/SKILL.md` | `/video-prompting` | #9 (شروط Google العامة — مفاهيمي) | ناجح | مفحوص (2026-12-25) | `قيد الاختبار` |
 
 ## 3. فهرس المراجع الداخلية والقوالب والمثال والاختبارات
 
 | النوع | المسار | المصدر/المرجع | الحالة |
 | --- | --- | --- | --- |
-| مرجع مهارة | `.claude/skills/design-system/references/design-md-spec.md` | #2 (`google-labs-code/design.md` — Apache 2.0) | ناجح وموثق |
+| مرجع مهارة | `.agents/skills/design-system/references/design-md-spec.md` | #2 (`google-labs-code/design.md` — Apache 2.0) | ناجح وموثق |
 | مرجع عام | `references/atmospheric-glass.md` | #3 (`atmospheric-glass/DESIGN.md` — Apache 2.0) | ناجح وموثق |
 | مرجع عام | `references/google-ai-visual-identity.md` | #10 (`design.google` — إسناد مفاهيمي دون نسخ نصوص أو شعارات) | ناجح وموثق مع تقييد العلامة التجارية |
 | مرجع عام | `references/responsive-design.md` | #11 (`web.dev/learn/design` — CC BY 4.0 / Apache 2.0) | ناجح وموثق |
-| قالب | `templates/SKILL.template.md` | معيار SkillsHub لـ Muse | جاهز ومطابق |
+| قالب | `templates/SKILL.template.md` | معيار SkillsHub-Muse لـ Muse Code | جاهز ومطابق |
 | قالب | `templates/DESIGN.template.md` | #2 (`google-labs-code/design.md` — Apache 2.0) | جاهز ومطابق |
-| مثال | `examples/demo-project/CLAUDE.md` | نموذج دمج خريطة التوجيه | ناجح ومطابق |
+| مثال | `examples/demo-project/AGENTS.md` | نموذج دمج خريطة التوجيه | ناجح ومطابق |
 | مثال | `examples/demo-project/DESIGN.md` | هوية تجريبية عربية RTL («مدار المعرفة») | ناجح ومطابق |
-| اختبار | `tests/INVOCATION-TESTS.md` | مصفوفة الاستدعاء للمهارات الثماني | منفذ توثيقيًا (التشغيل الحي داخل Muse مطلوب لاحقًا) |
+| اختبار | `tests/INVOCATION-TESTS.md` | مصفوفة الاستدعاء للمهارات الثماني | منفذ توثيقيًا (التشغيل الحي داخل Muse Code معلق) |
 | اختبار | `tests/ACCEPTANCE-TESTS.md` | التحقق الفعلي من البنية والصياغة والروابط والنسخ | منفذ ومسجلة نتائجه |
 
 ## 4. سياسة الإسناد وعدم النسخ
 
-- كل محتوى مأخوذ من مصادر مرخصة بـ **Apache 2.0** أو **CC BY 4.0** جرت إعادة صياغته بأسلوب SkillsHub مع الإسناد الصريح للمصدر والترخيص.
+- كل محتوى مأخوذ من مصادر مرخصة بـ **Apache 2.0** أو **CC BY 4.0** جرت إعادة صياغته بأسلوب SkillsHub-Muse مع الإسناد الصريح للمصدر والترخيص.
 - المحتوى المشار إليه في `design.google` اقتُصر على استخلاص المبادئ المفاهيمية العامة دون نسخ نصوص أو استعمال أي شعارات أو علامات تجارية مملوكة لـ Google.
 - الروابط المقتطعة ستُحدَّث فور تزويد المستودع بروابطها الكاملة وإعادة فحص تراخيصها.

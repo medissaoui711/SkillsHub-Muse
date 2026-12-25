@@ -11,7 +11,7 @@ description: >-
   ولا عند بناء هوية لونية من الصفر (استخدم design-system).
 ---
 
-# accessibility-audit — تدقيق إمكانية الوصول (Muse)
+# accessibility-audit — تدقيق إمكانية الوصول (Muse Code)
 
 ## الهدف
 
