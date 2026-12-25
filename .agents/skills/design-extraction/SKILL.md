@@ -17,12 +17,12 @@ description: >-
 
 تحويل الأنماط والتعريفات المبعثرة داخل الشيفرة المصدرية لمشروع قائم إلى مسودة `DESIGN.md` منظمة ودقيقة دون الحاجة لتشغيل أو بناء التطبيق، مع كشف التكرارات والانحرافات دون تعديل ملفات المصدر.
 
-> **الإسناد المصدري:** أُعيدت صياغة خطوات الاستخراج الثابت والترجمة الدلالية للأنماط من **`google-labs-code/stitch-skills` (`extract-design-md`)** (رخصة **Apache License 2.0**): [`https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md`](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md)، وتنسيق المخرج يتبع [../design-system/references/design-md-spec.md](../design-system/references/design-md-spec.md) (`google-labs-code/design.md` — Apache 2.0).
+> **الإسناد المصدري:** أُعيدت صياغة خطوات الاستخراج الثابت والترجمة الدلالية للأنماط من **`google-labs-code/stitch-skills` (`extract-design-md`)** (رخصة **Apache License 2.0**): [`https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md`](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md)، وتنسيق المخرج يتبع مواصفة `google-labs-code/design.md` (رخصة **Apache License 2.0**).
 
 ## المدخلات
 
 - مسارات ملفات المشروع، وخاصةً ملفات التعريف والإعداد (`package.json` إن وجد)، ملفات الأنماط العالمية، إعدادات Tailwind أو كتل `@theme`، ومتغيرات `:root` وقوالب المكونات الأساسية.
-- أي ملف `AGENTS.md` أو ملاحظات هوية حالية لتمييز القيم الرسمية عن القيم الشاذة.
+- أي ملف تعليمات أو ملاحظات هوية حالية لتمييز القيم الرسمية عن القيم الشاذة.
 
 ## خطوات التنفيذ
 
@@ -31,7 +31,7 @@ description: >-
 3. **إزالة التكرار والتجميع:** اجمع الألوان والمسافات شبه المتطابقة واكشف التكرارات والانحرافات لإبراز المصدر الأرجح للحقيقة.
 4. **الترجمة الدلالية:** حوّل الفئات والقيم التقنية إلى وصف تصميمي واضح (مثل ترجمة `rounded-full` إلى «حواف كبسولية دائرية كاملة»، وربط كل قيمة `Hex` باسم وصفي ودور وظيفي كالسطح الأساسي أو لون التأكيد).
 5. **فحص العربية وRTL:** سجّل حالة الاتجاه الفعلية (`dir="rtl"`، استخدام الخصائص المنطقية مقابل `left`/`right` الثابتة، وتوفر خط عربي مخصص أم الاعتماد على خطوط النظام).
-6. **توليد مسودة `DESIGN.md`:** اكتب ترويسة YAML بالرموز الفعلية متبوعة بأقسام Markdown الوصفية (الأجواء العامة، لوحة الألوان والأدوار، قواعد الطباعة، أنماط المكونات، ومبادئ التخطيط) مع قسم يوضّح التكرارات والانحرافات.
+6. **توليد مسودة `DESIGN.md`:** اكتب ترويسة YAML بالرموز الفعلية (`name`، `description`، `direction`، `language`، `colors`، `typography`، `spacing`، `rounded`، `components` بمفاتيح مسطحة وإحالات `{group.token}` دون تداخل عميق) متبوعة بأقسام Markdown الوصفية (الأجواء العامة، لوحة الألوان والأدوار، قواعد الطباعة، أنماط المكونات، ومبادئ التخطيط) مع قسم يوضّح التكرارات والانحرافات.
 7. ميّز القيم المؤكدة من الكود عن أي تصنيف دلالي استنتاجي يتطلب تأكيد صاحب المشروع.
 
 ## المخرجات

@@ -17,7 +17,7 @@ description: >-
 
 منع الحلول القديمة الثقيلة عبر توجيه Muse Code نحو قدرات HTML وCSS الأصلية المدعومة حديثًا (الطبقة العليا، انتقالات العرض، الأنيميشن المرتبط بالتمرير، استعلامات الحاوية، والتموضع المرتكز)، مع ضمان التدهور الآمن للمتصفحات الأقدم.
 
-> **مرجع مصدر المبادئ:** مستوحى مفاهيميًا من مشروع **`GoogleChrome/modern-web-guidance`** (رخصة **Apache License 2.0**) ومن **`web.dev/learn/design`** (رخصة **CC BY 4.0 / Apache 2.0**)، ومُعاد الصياغة بالكامل لـ **Muse Code**. اقرأ [../../../references/responsive-design.md](../../../references/responsive-design.md) عند معالجة أنماط التجاوب.
+> **مرجع مصدر المبادئ:** مستوحى مفاهيميًا من مشروع **`GoogleChrome/modern-web-guidance`** (رخصة **Apache License 2.0**) ومن **`web.dev/learn/design`** (رخصة **CC BY 4.0 / Apache 2.0**)، ومُعاد الصياغة بالكامل لـ **Muse Code**.
 
 ## المدخلات
 
@@ -33,7 +33,7 @@ description: >-
    - قوائم عائمة وتلميحات: `popover` API و`CSS Anchor Positioning`.
    - انتقالات حالة وتغيير مشاهد: `View Transitions API`.
    - تأثيرات مرتبطة بالتمرير: `Scroll-driven Animations` (`animation-timeline`) للحفاظ على سلاسة الخيط الرئيسي.
-   - تخطيط مرن ومستقل: `CSS Grid`، `Flexbox`، `Container Queries` (`@container`)، ووحدات العرض الحديثة (`dvh`/`svh`).
+   - تخطيط متجاوب ومرن: `Flexbox` لأحادي البعد، `CSS Grid` لثنائي البعد، `Container Queries` (`@container`) للمكونات المستقلة، وحدات العرض الحديثة (`dvh`/`svh`)، صور مرنة (`max-inline-size: 100%`، `block-size: auto`، `aspect-ratio`)، ومراعاة قدرات الجهاز (`pointer: coarse`/`fine`، `orientation`).
 3. **قاعدة العربية وRTL:** استخدم دائمًا الخصائص المنطقية (`inline-size`، `block-size`، `margin-inline`، `padding-inline`، `inset-inline-start`) بدل الخصائص الفيزيائية لتعمل التخطيطات والتموضعات تلقائيًا في `RTL` و`LTR`.
 4. تحقّق من حالة الدعم (`Baseline`) وأضف بديلًا تدريجيًا (`@supports` أو سلوكًا وظيفيًا آمنًا) عند استخدام ميزة حديثة قد تغيب في متصفحات أقدم.
 5. **مراعاة الحركة:** احترم `prefers-reduced-motion` وحرّك الخصائص الصديقة للمركّب (`transform` و`opacity`) لتجنب إعادة التخطيط المكلفة.

@@ -1,0 +1,51 @@
+SkillsHub-Muse
+Copyright 2026 Mohamed Issaoui
+
+This repository is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the complete license text.
+
+Third-Party Source Attributions (paraphrased rules only; no verbatim copying; full details in CATALOG.md):
+
+1. google-gemini/demolab (skills/gemini-frontend-design)
+   License: Apache License 2.0
+   Used for: frontend-design
+
+2. google-labs-code/design.md
+   License: Apache License 2.0
+   Used for: design-system, design-md-spec.md, DESIGN.template.md
+
+3. google-labs-code/design.md (examples/atmospheric-glass/DESIGN.md)
+   License: Apache License 2.0
+   Used for: references/atmospheric-glass.md
+
+4. google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md)
+   License: Apache License 2.0
+   Used for: design-extraction
+
+5. google-labs-code/stitch-skills (plugins/stitch-utilities/skills/enhance-prompt)
+   License: Apache License 2.0
+   Used for: prompt-enhancement
+
+6. GoogleChrome/modern-web-guidance
+   License: Apache License 2.0
+   Used for: modern-web
+
+7. ChromeDevTools/chrome-devtools-mcp (skills/a11y-debugging)
+   License: Apache License 2.0
+   Used for: accessibility-audit
+
+8. Google Cloud Blog — ultimate-prompting-guide-for-nano-banana
+   Terms: Google general copyright & terms (conceptual guidance only; no open text license)
+   Used for: image-prompting
+
+9. Google Cloud Blog — ultimate-prompting-guide-for-veo-3-1
+   Terms: Google general copyright & terms (conceptual guidance only; no open text license)
+   Used for: video-prompting
+
+10. Google Design — google-ai-era-visual-identity
+    Terms: Google general copyright & terms (conceptual guidance only; no logos or trademarks)
+    Used for: references/google-ai-visual-identity.md
+
+11. web.dev — Learn Responsive Design (web.dev/learn/design)
+    License: CC BY 4.0 (content) / Apache License 2.0 (code samples)
+    Used for: references/responsive-design.md, modern-web
